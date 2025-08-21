@@ -1,0 +1,72 @@
+<app-nav></app-nav>
+
+<div class="activity-grid">
+  <!-- Activity column -->
+  <section class="box feature activity-card">
+    <div class="inner">
+      <div class="activity-header">
+        <h2>Activity</h2>
+
+        <div class="activity-controls">
+          <input type="search" placeholder="Search transactions…" (input)="setQuery(($any($event.target)).value)" />
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="activity-table">
+          <thead>
+            <tr>
+              <th (click)="toggleSort('date')">Date <span class="sort" [class.active]="isSorted('date','desc') || isSorted('date','asc')" [attr.data-dir]="isSorted('date','asc') ? 'asc' : (isSorted('date','desc') ? 'desc' : null)"></span></th>
+              <th>Description</th>
+              <th class="right" (click)="toggleSort('amount')">Amount <span class="sort" [class.active]="isSorted('amount','desc') || isSorted('amount','asc')" [attr.data-dir]="isSorted('amount','asc') ? 'asc' : (isSorted('amount','desc') ? 'desc' : null)"></span></th>
+            </tr>
+          </thead>
+
+          <tbody>
+            @if (filtered().length === 0) {
+              <tr><td colspan="3" class="empty">No transactions found.</td></tr>
+
+            } @else {
+              @for (t of filtered(); track t.id) {
+                <tr>
+                  <td>{{ asDate(t.date) | date:'mediumDate':'UTC' }}</td>
+                  <td>{{ t.description }}</td>
+                  <td class="right" [class.negative]="t.amount < 0" [class.positive]="t.amount > 0">{{ t.amount | currency:'USD':'symbol':'1.2-2' }}</td>
+                </tr>
+              }
+            }
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Summary column -->
+  <aside class="activity-side">
+    <section class="box summary-card">
+      <div class="inner">
+        <h3>Account Summary</h3>
+
+        <div class="balance" [class.negative]="totalBalance() < 0" [class.positive]="totalBalance() >= 0">{{ totalBalance() | currency:'USD':'symbol':'1.2-2' }}
+          <div class="balance-label">Total Balance</div>
+        </div>
+
+        <ul class="summary-list">
+          <li><span>Credits</span><strong>{{ totalCredits() | currency:'USD':'symbol':'1.2-2' }}</strong></li>
+          <li><span>Debits</span><strong>{{ totalDebits() | currency:'USD':'symbol':'1.2-2' }}</strong></li>
+          <li><span>Transactions</span><strong>{{ transactions().length }}</strong></li>
+          <li><span>Last activity</span>
+            <strong>
+              @if (lastActivity()) {
+                {{ lastActivity() | date:'mediumDate' }}
+
+            } @else {
+                No activity
+            }
+            </strong>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </aside>
+</div>

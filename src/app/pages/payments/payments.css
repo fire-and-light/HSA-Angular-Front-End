@@ -1,0 +1,270 @@
+:host {
+  display: block;
+  min-height: 70vh;
+}
+
+.payments-layout {
+  display: grid;
+  justify-items: center;
+  min-height: inherit;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+.payments-card {
+  width: 100%;
+  max-width: 640px;
+  margin: 2.5rem 0;
+  border-radius: 1rem;
+  background: #fff;
+  box-shadow: 0 8px 32px 0 rgba(0,0,0,0.32), 0 1.5px 8px 0 rgba(0,0,0,0.18);
+  padding: 2rem 2.5rem 1.5rem 2.5rem;
+}
+
+.payments-card h2 {
+  margin-bottom: 0.75rem;
+  color: #444;
+}
+
+.balance-line {
+  margin: 0 0 1rem;
+  color: #444;
+}
+
+.add-funds-form .form-group { margin-bottom: 0.9rem; }
+.add-funds-form label { display: block; font-weight: 600; color: #333; margin-bottom: 0.35rem; }
+.add-funds-form input[type="number"],
+.add-funds-form input[type="text"] {
+  width: 100%;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  color: #444;
+}
+
+.add-funds-form input[type="number"]::-webkit-outer-spin-button,
+.add-funds-form input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.add-funds-form input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+.add-funds-form a.button.primary {
+  display: inline-block;
+  margin-top: 0.5rem;
+}
+
+.bank-options {
+  display: grid;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+}
+
+.bank-option {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: .4rem .6rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.bank-option input[type="radio"] {
+  margin: 0;
+}
+
+.bank-option span {
+  color: #444;
+}
+
+.add-funds-form .form-group + .form-group {
+  margin-top: 0.75rem;
+}
+
+.form-select {
+  width: 100%;
+  padding: 0.65rem 2.25rem 0.65rem 0.8rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: #fff;
+  color: #444;
+  line-height: 1.2;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  box-sizing: border-box;
+  transition: border-color .2s ease, box-shadow .2s ease, background-color .2s ease;
+  background-image: url("data:image/svg+xml,%3Csvg width='16' height='16' viewBox='0 0 20 20' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='%23444' d='M5.5 7.5l4.5 4.5 4.5-4.5 1.5 1.5-6 6-6-6z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.8rem center;
+  background-size: 0.9rem;
+}
+
+.form-select:hover {
+  border-color: #bbb;
+}
+
+.form-select:focus {
+  outline: none;
+  border-color: #f36;                       
+  box-shadow: 0 0 0 3px rgba(255, 51, 102, .22);
+}
+
+.form-select:disabled {
+  background-color: #f7f7f7;
+  color: #999;
+  cursor: not-allowed;
+}
+
+.add-funds-form .form-group + .form-group {
+  margin-top: 0.75rem;
+}
+
+.form-select.ng-invalid.ng-touched {
+  border-color: #d02;                
+  box-shadow: 0 0 0 3px rgba(221, 0, 34, .12);
+}
+
+.button.primary {
+  background: rgb(0, 144, 197);
+  color: #fff;
+  border-radius: 2rem;
+  font-size: 1rem;
+  padding: 0.85rem 2.0rem;
+  cursor: pointer;
+}
+
+.button.primary:hover {
+  background: #006b94;
+}
+
+.error {
+    color: #d02;
+    font-size: 0.9rem;
+    margin-top: 0.25rem;
+}
+
+.success {
+    margin-top: 0.75rem;
+    color: #2a9d8f;
+}
+
+.add-funds-form input[type="number"],
+.add-funds-form input[type="text"],
+.add-funds-form textarea {
+  width: 100%;
+  padding: 0.65rem 0.8rem;       
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: #fff;
+  color: #444;
+  line-height: 1.2;
+  box-sizing: border-box;
+  transition: border-color .2s ease, box-shadow .2s ease, background-color .2s ease;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.add-funds-form input[type="number"]::-webkit-outer-spin-button,
+.add-funds-form input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none; margin: 0;
+}
+
+.add-funds-form input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+.add-funds-form input:focus,
+.add-funds-form textarea:focus {
+  outline: none;
+  border-color: #f36;
+  box-shadow: 0 0 0 3px rgba(255, 51, 102, .22);
+}
+
+.add-funds-form input:disabled,
+.add-funds-form textarea:disabled {
+  background-color: #f7f7f7;
+  color: #999;
+  cursor: not-allowed;
+}
+
+.add-funds-form .ng-invalid.ng-touched {
+  border-color: #d02;
+  box-shadow: 0 0 0 3px rgba(221, 0, 34, .12);
+}
+
+.add-funds-form .form-group + .form-group {
+  margin-top: 0.75rem;
+}
+
+.bank-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.6);
+  display: grid;
+  place-items: center;
+  z-index: 2000;
+}
+
+.bank-modal {
+  max-width: 560px;
+  width: 92%;
+  background: #fff !important;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.25);
+}
+.bank-modal .inner { padding: 1.25rem; }
+
+.header {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: .75rem; margin-bottom: .5rem;
+}
+.close-btn {
+  background: transparent; border: none; font-size: 1.5rem; font-weight: 800;
+  color: #444; cursor: pointer; line-height: 1;
+}
+.close-btn:hover { color: #000; }
+
+.bank-form .form-group { margin-bottom: 0.9rem; }
+.bank-form label { display: block; font-weight: 600; color: #333; margin-bottom: 0.35rem; }
+
+.bank-form input[type="text"],
+.bank-form .form-select,
+.form-select {
+  width: 100%;
+  padding: 0.65rem 0.8rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: #fff;
+  color: #444;
+  box-sizing: border-box;
+}
+
+/* Add Bank modal — make Save/Cancel identical size */
+.bank-overlay .actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.bank-overlay .actions a.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.65rem 1rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.button.alt {
+  background: #eee;
+  color: #333;
+  border-radius: 2rem;
+  cursor: pointer;
+}
+
+.button.alt:hover {
+  background: #e0e0e0; 
+}

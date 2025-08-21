@@ -1,0 +1,9 @@
+{
+  "routes": {
+    "/": {},
+    "/activity": {},
+    "/cardservices": {},
+    "/home": {},
+    "/payments": {}
+  }
+}

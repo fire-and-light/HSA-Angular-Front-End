@@ -1,0 +1,119 @@
+#footer {
+  background: #2b2b2b;
+  color: #ccc;
+  padding: 3rem 0;
+  font-size: 0.9rem;
+}
+
+#footer .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+#footer .contact {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+#footer .contact h3 {
+  color: #fff;
+  font-size: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+#footer .contact p {
+  color: #aaa;
+  margin-bottom: 1.5rem;
+}
+
+#footer .contact-info {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 2rem 0;
+  text-align: left;
+  display: inline-block;
+}
+
+#footer .contact-info li {
+  margin: 0.5rem 0;
+  padding-left: 2rem;
+  position: relative;
+  color: #aaa;
+}
+
+#footer .contact-info li:before {
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #fff;
+}
+
+#footer .contact-info li.icon.fa-phone:before {
+  content: "\f095"; /* phone */
+}
+#footer .contact-info li.icon.fa-envelope:before {
+  content: "\f0e0"; /* envelope */
+}
+#footer .contact-info li.icon.fa-map-marker-alt:before {
+  content: "\f3c5"; /* map marker */
+}
+
+#footer .icons {
+  display: flex;
+  justify-content: center;
+  gap: 1.2rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#footer .icons li a {
+  display: inline-block;
+  font-size: 1.2rem;
+  color: #ccc;
+  width: 2.5rem;
+  height: 2.5rem;
+  line-height: 2.5rem;
+  text-align: center;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  text-decoration: none;
+  transition: all 0.2s ease-in-out;
+}
+
+#footer .icons li a:hover {
+  background: #fff;
+  color: #2b2b2b;
+}
+
+#footer .copyright {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 1.5rem;
+  text-align: center;
+  font-size: 0.8rem;
+  color: #777;
+}
+
+#footer .copyright .menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: inline-flex;
+  gap: 1rem;
+}
+
+#footer .copyright .menu li {
+  display: inline;
+}
+
+#footer .copyright .menu a {
+  color: #aaa;
+  text-decoration: none;
+}
+
+#footer .copyright .menu a:hover {
+  color: #fff;
+}

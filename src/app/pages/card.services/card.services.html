@@ -1,0 +1,25 @@
+<app-nav></app-nav>
+
+<div class="card-services-layout">
+    <section class="box feature card-services-card">
+        <div class="inner">
+            <h2>Card Services</h2>
+
+            <!-- Card status -->
+            <div class="block">
+                <h3>Card status</h3>
+                <p class="muted">Current state: <strong [class.negative]="isLocked()" [class.positive]="!isLocked()">{{ isLocked() ? 'Locked' : 'Active' }}</strong></p>
+                <a class="button primary" role="button" (click)="$event.preventDefault(); toggleLock()">{{ isLocked() ? 'Unlock card' : 'Lock card' }}</a>
+            </div>
+
+            <hr />
+
+            <!-- Replace card -->
+            <div class="block">
+                <h3>Replace card</h3>
+                <p class="muted">Request a new physical card if yours is lost, stolen, or damaged.</p>
+                <a href="" class="button alt" role="button" [class.is-disabled]="replacementRequested()" [attr.aria-disabled]="replacementRequested()" (click)="$event.preventDefault(); !replacementRequested() && requestReplacement()">{{ replacementRequested() ? 'Replacement requested' : 'Request replacement' }}</a>
+            </div>
+        </div>
+    </section>
+</div>

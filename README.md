@@ -13,6 +13,7 @@ npm install -g http-server
 
 # Serve the build
 
-http-server dist/HSA/browser -p 4200
+npx http-server dist/HSA/browser -p 4200
+
 
 The app will be available at http://localhost:4200/
